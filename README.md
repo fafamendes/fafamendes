@@ -41,6 +41,9 @@
 ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white)
 
 ## Estatísticas
+
+[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=fafamendes&theme=dark)](https://git.io/streak-stats)
+
 ![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=fafamendes&show_icons=true&hide=contribs,issues&theme=dark)
 
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=fafamendes&layout=pie&theme=dark)
